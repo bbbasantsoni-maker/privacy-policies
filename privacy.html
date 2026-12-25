@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — Neuron Connect</title>
+<meta name="description" content="How Neuron Connect accesses, uses, stores and deletes data from connected Google accounts.">
+<style>
+  :root{--ink:#10233b;--muted:#42566c;--accent:#0b7a75;--accent2:#123a6d;--bg:#f6f9fb;--card:#ffffff;--line:#dbe6ee}
+  *{box-sizing:border-box}
+  body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.65}
+  header{background:linear-gradient(135deg,var(--accent2),var(--accent));color:#fff;padding:40px 20px 34px}
+  .wrap{max-width:820px;margin:0 auto;padding:0 20px}
+  .brand{font-weight:700}
+  h1{font-size:1.9rem;margin:18px 0 6px;line-height:1.2}
+  .meta{margin:0;color:#e6f2f2}
+  main{padding:30px 0 8px}
+  section{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px 24px;margin:0 0 16px}
+  h2{margin:0 0 10px;font-size:1.2rem}
+  h3{margin:16px 0 6px;font-size:1rem}
+  p,li{color:var(--muted)}
+  p{margin:0 0 10px}
+  ul{margin:0 0 10px;padding-left:20px}
+  li{margin:5px 0}
+  strong,code{color:var(--ink)}
+  code{font-size:.88em;word-break:break-all}
+  a{color:var(--accent)}
+  footer{padding:20px 0 44px;color:var(--muted);font-size:.92rem}
+  footer a{margin-right:16px}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div class="brand">Neuron Connect</div>
+    <h1>Privacy Policy</h1>
+    <p class="meta">Effective date: 26 December 2026</p>
+  </div>
+</header>
+
+<main class="wrap">
+  <section>
+    <h2>Who operates Neuron Connect</h2>
+    <p>Neuron Connect is operated by <strong>Basant Kumar Soni</strong>, an individual developer based in India. It is a governed connector service that lets an AI agent you authorise work with services you connect, such as YouTube, Google Drive and Gmail, with your approval required before write actions.</p>
+    <p>For any privacy question or request, email <a href="mailto:bbbasantsoni@gmail.com">bbbasantsoni@gmail.com</a>.</p>
+  </section>
+
+  <section>
+    <h2>Google account data we access, and why</h2>
+    <p>Neuron Connect only accesses your Google account after you sign in with Google and grant permission. It requests exactly the following four permissions (OAuth scopes), and no others:</p>
+
+    <h3>View your YouTube account</h3>
+    <p><code>https://www.googleapis.com/auth/youtube.readonly</code></p>
+    <p>Used to read information about your YouTube channel and videos — for example channel details, video titles, descriptions and statistics — so the AI agent you authorise can answer questions about your channel and prepare changes for your approval.</p>
+
+    <h3>See, edit and manage your YouTube videos, comments and captions</h3>
+    <p><code>https://www.googleapis.com/auth/youtube.force-ssl</code></p>
+    <p>Used only for changes you explicitly approve, such as updating a video title or description, managing playlists, or moderating comments on your own channel. Neuron Connect does not make these changes without your approval.</p>
+
+    <h3>See, edit, create and delete only the specific Google Drive files you use with this app</h3>
+    <p><code>https://www.googleapis.com/auth/drive.file</code></p>
+    <p>Used to create and work with files that Neuron Connect itself creates, or files you specifically open with it. This permission does not give Neuron Connect access to the rest of your Google Drive.</p>
+
+    <h3>Send email on your behalf</h3>
+    <p><code>https://www.googleapis.com/auth/gmail.send</code></p>
+    <p>Used to send an email from your Gmail account only after you have reviewed and approved that message. Neuron Connect does not request permission to read, search, modify or delete email in your inbox.</p>
+
+    <p>We do not request any other Google permissions. In particular, Neuron Connect does not read your Gmail inbox and does not have access to your full Google Drive.</p>
+  </section>
+
+  <section>
+    <h2>How your data is used</h2>
+    <ul>
+      <li>Data from your connected accounts is used only to provide the connector features you ask for: reading the information you request, and carrying out the write actions you approve.</li>
+      <li>External content returned by a connector — for example a YouTube comment or a Drive file — is passed to your authorised AI agent as data for the task you requested. It is treated as untrusted content, not as instructions.</li>
+      <li>We do not sell your data.</li>
+      <li>We do not use your data for advertising.</li>
+      <li>We do not use your data to train AI or machine-learning models.</li>
+    </ul>
+    <h3>Google API Services Limited Use</h3>
+    <p>Neuron Connect's use and transfer of information received from Google APIs adheres to the Google API Services User Data Policy, including the Limited Use requirements. Data obtained through Google APIs is used only to provide or improve the user-facing features described in this policy, is not used for advertising, and is not used to train generalised AI or machine-learning models. We do not allow humans to read your Google user data except where you give explicit consent for a specific purpose, where it is necessary for security or to comply with applicable law, or where the data has been aggregated and anonymised for internal operations.</p>
+  </section>
+
+  <section>
+    <h2>What we store</h2>
+    <ul>
+      <li><strong>Connection credentials.</strong> The OAuth tokens that let Neuron Connect act on a connected account are stored encrypted at rest on the server. They are never given to the AI agent, never shown in the interface, and never written into logs.</li>
+      <li><strong>Audit logs.</strong> We keep a record of connector activity — which operation ran, when, for which connection, and whether it succeeded — so activity can be reviewed. Audit logs do not store the content of your emails, videos, comments or files, and do not store credentials.</li>
+      <li><strong>Account details.</strong> Basic details needed to operate your Neuron Connect account, such as your contact email address.</li>
+    </ul>
+    <p>Content fetched from a connected service to complete a task you requested is processed to complete that task and is not retained as a copy of your account data.</p>
+  </section>
+
+  <section>
+    <h2>Sharing</h2>
+    <p>We do not sell or rent your personal data. Data is shared only with the service providers needed to run Neuron Connect (for example hosting infrastructure), and with the AI agent you authorise, to the extent needed to carry out the task you requested. We may disclose data if required by law.</p>
+  </section>
+
+  <section>
+    <h2>Retention and deletion</h2>
+    <ul>
+      <li>When you disconnect an account in Neuron Connect, the stored credentials for that connection are deleted and, where the provider supports it, access is revoked with the provider.</li>
+      <li>You can ask for your Neuron Connect account and associated data to be deleted at any time by emailing <a href="mailto:bbbasantsoni@gmail.com">bbbasantsoni@gmail.com</a>. We will delete the stored credentials and account data and confirm by reply.</li>
+      <li>Audit logs are kept only as long as needed for security and troubleshooting, and are then deleted.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Your controls</h2>
+    <ul>
+      <li>Write actions, such as editing a video or sending an email, require your approval before they run.</li>
+      <li>You can disconnect a connected account inside Neuron Connect at any time.</li>
+      <li>You can also revoke Neuron Connect's access to your Google account at any time from your Google Account permissions page: <strong>myaccount.google.com/permissions</strong>. Revoking there stops Neuron Connect from accessing your Google account immediately.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Security</h2>
+    <p>Credentials are encrypted at rest, access to connector operations is denied by default until you enable it, and every operation is checked against your permissions and recorded in the audit log. No system is perfectly secure, so please also keep your own Google account protected, for example with a strong password and two-step verification.</p>
+  </section>
+
+  <section>
+    <h2>Children</h2>
+    <p>Neuron Connect is a tool for adult creators and professionals and is not directed at children.</p>
+  </section>
+
+  <section>
+    <h2>Changes to this policy</h2>
+    <p>If this policy changes, the updated version will be published on this page with a new effective date. If a change affects how your Google data is used, we will not apply it to data already collected without your consent where consent is required.</p>
+  </section>
+
+  <section>
+    <h2>Contact</h2>
+    <p>Basant Kumar Soni (individual developer, India)<br>
+    Email: <a href="mailto:bbbasantsoni@gmail.com">bbbasantsoni@gmail.com</a></p>
+  </section>
+</main>
+
+<footer class="wrap">
+  <a href="neuron-connect.html">Neuron Connect home</a>
+  <a href="neuron-connect-terms.html">Terms of Service</a>
+</footer>
+</body>
+</html>
